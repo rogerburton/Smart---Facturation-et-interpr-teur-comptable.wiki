@@ -9,3 +9,5 @@ Le membre en contrat utilise sans le savoir le modèle Activité, avec des fonct
 **Cas 3** :	l’Activité sert à une structure propre pour administrer tout ou partie de ses opérations directement dans sa compta (celle de la structure propre comme entité légale). C’est le Cas 1, mais branché sur un plan comptable totalement indépendant de Smart (aucune implication dans la compta de Smart). Il faut simplement prévoir en plus la gestion notre propre commission sur les opérations. Et le jeu de règles des accords de crédit autorisés pour ce modèle et cette structure.
 
 **Cas 4 _(mixte 2 et 3)_** : une structure propre qui souhaite encapsuler totalement une part de ses opérations (Cas 2) et seulement administrer l’autre partie, mais dans sa compta à elle (Cas 3).
+
+Rappel: un "compte Smart" enregistre les flux financiers dans un sous-compte "caisse" et un sous-compte "banque". Les accords conclus sont enregistrés dans des comptes dettes et créances (produits et charges, comptes clients et comptes fournisseurs). Ils sont soldés au fur et à mesure des encaissements et décaissements, enregistrés dans les comptes Caisse et Banque.
