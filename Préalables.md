@@ -2,6 +2,8 @@ Tous les comptes Smart sont de même nature.
 L'Activité est le modèle générique.
 Le membre en contrat utilise sans le savoir le modèle Activité, avec des fonctionnalités réduites.
 
+Le contrat de travail est entendu comme dérivé de la facture: il y a bien un vendeur (de travail) et un acheteur (de ce travail). La nature de la vente impose un modèle particulier de contrat, qui n'est pas la facture, mais le contrat de travail.
+
 **Cas 1** :	la vente est conclue par une Activité au sens habituel du terme chez nous, à savoir une entité pseudo légale, une partie conventionnellement bornée de Smart.
 
 **Cas 2** :	la vente est conclue par une structure propre totalement encapsulée dans une Activité. Smart fait office de « buffer » et il convient simplement de prévoir en plus du dispositif du Cas 1 la « compensation » (tréso et compta) des mouvements dans et de l’Activité VERS la compta) de la structure. C’est de l’interCo (même si à proprement parler ces structures propres ne sont pas des « filiales » de Smart).
