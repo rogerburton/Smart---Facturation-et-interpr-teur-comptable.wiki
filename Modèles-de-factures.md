@@ -1,4 +1,6 @@
-Un certain nombre d'étapes dans l'encodage d'une factures peuvent être évitée dès le départ, en choisissant un modèle de facture dédié à un type de vente.
+Un certain nombre d'étapes dans l'encodage d'une factures peuvent être évitée dès le départ, en choisissant un modèle dédié à un type de vente.
+
+Un modèle de vente, ce n’est pas un template pdf, c’est d’abord un jeu de règles et un scénario d’encodage (contraintes, points de contrôle, validation). C’est aussi un modèle qui est d’abord conçu comme un bloc: l’on peut ainsi composer des factures complexes en associant divers blocs-types.
 
 <table class="MsoNormalTable" border="1" cellspacing="0" cellpadding="0" style="border-collapse:collapse;border:none;mso-border-alt:solid windowtext .5pt;
  mso-yfti-tbllook:1184;mso-padding-alt:0cm 5.4pt 0cm 5.4pt;mso-border-insideh:
@@ -6,7 +8,7 @@ Un certain nombre d'étapes dans l'encodage d'une factures peuvent être évité
  <tbody><tr style="mso-yfti-irow:0;mso-yfti-firstrow:yes">
   <td width="111" valign="top" style="width:83.4pt;border:solid windowtext 1.0pt;
   mso-border-alt:solid windowtext .5pt;padding:0cm 5.4pt 0cm 5.4pt">
-  <p class="MsoNormal">Modèles de facture<o:p></o:p></p>
+  <p class="MsoNormal">Modèles <o:p></o:p></p>
   </td>
   <td width="274" valign="top" style="width:205.5pt;border:solid windowtext 1.0pt;
   border-left:none;mso-border-left-alt:solid windowtext .5pt;mso-border-alt:
