@@ -280,3 +280,7 @@ Un modèle de vente, ce n’est pas un template pdf, c’est d’abord un jeu de
   </td>
  </tr>
 </tbody></table>
+
+A priori, on devrait pouvoir intégrer dans cette liste:
+
+Vente de travail = contrat de travail = pas de TVA mais Cotisations sociales ... pour le reste, il s'agit bien d'une transaction commerciale avec un vendeur, un acheteur, un tarif, etc.
